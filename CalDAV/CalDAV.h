@@ -19,7 +19,7 @@ public:
 	void    StartGetEvents(const String& path, const Vector<String>& urls);
 	void    StartAddEvent(const String& path, const String& ical_data);
 	void    StartUpdateEvent(const String& path, const String& ical_data, const String& etag = Null);
-	void    StartDeleteEvent(const String& path);
+	void    StartDeleteEvent(const String& path, const String& etag = Null);
 	void    StartGetEvent(const String& path);
     
 	// Blocking variants
@@ -30,7 +30,7 @@ public:
 	String  GetEvents(const String& path, const Vector<String>& urls);
 	bool    AddEvent(const String& path, const String& ical_data);
 	bool    UpdateEvent(const String& path, const String& ical_data, const String& etag = Null);
-	bool    DeleteEvent(const String& path);
+	bool    DeleteEvent(const String& path, const String& etag = Null);
 	String  GetEvent(const String& path);
 };
 
